@@ -8,5 +8,5 @@ To run this project in your android device follow this rules:
    - Now you can play and hope you enjoy.
 
  
-Here I left [**my Website**](alexreisdev.com).
+MyWebsite: http://alexreisdev.com/
 
